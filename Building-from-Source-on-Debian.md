@@ -23,6 +23,7 @@ Step 7 : create new Window in screen session (Ctrl + a + [Space])
 Step 8 : execute simplewallet  
 	`cd src`
 	`./simplewallet`
+  
 Step 9 : answer with G for generating a new wallet  
 Step 10 : when Prompted for password enter one, and dont forget it!!! It cannot be retrieved! Your coins will be lost!!!!  
 Step 11 : save you wallet address and view key for later usage  
